@@ -20,3 +20,6 @@ reference/
 
 # Raw data from Investing.com (redistribution not allowed)
 data/raw/
+
+# R session history
+.Rhistory
