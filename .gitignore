@@ -8,9 +8,6 @@ __pycache__/
 # macOS
 .DS_Store
 
-# Group notebook kept only as a local reference
-reference/
-
 # LaTeX build files
 *.aux
 *.log
